@@ -1,3 +1,225 @@
 {
-  "photocards": []
+  "albums": [
+    {
+      "id": "uncut_gem",
+      "name": "UNCUT GEM",
+      "coverImage": "album_uncut_gem.jpeg",
+      "versions": [
+        {
+          "id": "digging",
+          "name": "DIGGING",
+          "coverImage": "version_digging.png",
+          "cards": [
+            "digging_personal_haum.webp",
+            "digging_personal_jiyu.webp",
+            "digging_personal_kya.webp",
+            "digging_personal_leesol.webp",
+            "digging_personal_sui.webp",
+            "digging_unit_01.webp",
+            "digging_unit_02.webp",
+            "digging_unit_03.webp",
+            "digging_unit_04.webp",
+            "digging_unit_05.webp"
+          ]
+        },
+        {
+          "id": "groundwork",
+          "name": "GROUNDWORK",
+          "coverImage": "version_groundwork.png",
+          "cards": [
+            "groundwork_personal_haum.webp",
+            "groundwork_personal_jiyu.webp",
+            "groundwork_personal_kya.webp",
+            "groundwork_personal_leesol.webp",
+            "groundwork_personal_sui.webp",
+            "groundwork_unit_01.webp",
+            "groundwork_unit_02.webp",
+            "groundwork_unit_03.webp",
+            "groundwork_unit_04.webp",
+            "groundwork_unit_05.webp"
+          ]
+        },
+        {
+          "id": "gem",
+          "name": "GEM",
+          "coverImage": "version_gem.webp",
+          "cards": [
+            "gem_personal_haum.webp",
+            "gem_personal_jiyu.webp",
+            "gem_personal_kya.webp",
+            "gem_personal_leesol.webp",
+            "gem_personal_sui.webp",
+            "gem_unit_01.webp",
+            "gem_unit_02.webp",
+            "gem_unit_03.webp",
+            "gem_unit_04.webp",
+            "gem_unit_05.webp"
+          ]
+        },
+        {
+          "id": "uncut",
+          "name": "UNCUT",
+          "coverImage": "version_uncut.png",
+          "cards": [
+            "uncut_personal_haum.webp",
+            "uncut_personal_jiyu.webp",
+            "uncut_personal_kya.webp",
+            "uncut_personal_leesol.webp",
+            "uncut_personal_sui.webp",
+            "uncut_unit_01.webp",
+            "uncut_unit_02.webp",
+            "uncut_unit_03.webp",
+            "uncut_unit_04.webp",
+            "uncut_unit_05.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delulu_pack",
+      "name": "DELULU PACK",
+      "coverImage": "album_delulu_pack.jpg",
+      "versions": [
+        {
+          "id": "bubble",
+          "name": "BUBBLE",
+          "coverImage": "version_bubble.webp",
+          "cards": [
+            "delulu_bubble_personal_haum.webp",
+            "delulu_bubble_personal_jiyu.webp",
+            "delulu_bubble_personal_kya.webp",
+            "delulu_bubble_personal_leesol.webp",
+            "delulu_bubble_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "calendar",
+          "name": "CALENDAR",
+          "coverImage": "version_calendar.webp",
+          "cards": [
+            "delulu_calendar_personal_haum.webp",
+            "delulu_calendar_personal_jiyu.webp",
+            "delulu_calendar_personal_kya.webp",
+            "delulu_calendar_personal_leesol.webp",
+            "delulu_calendar_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "crystalball",
+          "name": "CRYSTAL BALL",
+          "coverImage": "version_crystalball.webp",
+          "cards": [
+            "delulu_crystalball_personal_haum.webp",
+            "delulu_crystalball_personal_jiyu.webp",
+            "delulu_crystalball_personal_kya.webp",
+            "delulu_crystalball_personal_leesol.webp",
+            "delulu_crystalball_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "headphone",
+          "name": "HEADPHONE",
+          "coverImage": "version_headphone.jpg",
+          "cards": [
+            "delulu_headphone_personal_haum.webp",
+            "delulu_headphone_personal_jiyu.webp",
+            "delulu_headphone_personal_kya.webp",
+            "delulu_headphone_personal_leesol.webp",
+            "delulu_headphone_personal_sui.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whykikiii",
+      "name": "WhyKiiiKiii",
+      "coverImage": "album_whykikiii.jpeg",
+      "versions": [
+        {
+          "id": "amenities",
+          "name": "AMENITIES",
+          "coverImage": "version_amenities.webp",
+          "cards": [
+            "whyk_amenities_personal_haum.webp",
+            "whyk_amenities_personal_jiyu.webp",
+            "whyk_amenities_personal_kya.webp",
+            "whyk_amenities_personal_leesol.webp",
+            "whyk_amenities_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "guidebook",
+          "name": "GUIDE BOOK",
+          "coverImage": "version_guidebook.webp",
+          "cards": [
+            "whyk_guidebook_personal_haum.webp",
+            "whyk_guidebook_personal_jiyu.webp",
+            "whyk_guidebook_personal_kya.webp",
+            "whyk_guidebook_personal_leesol.webp",
+            "whyk_guidebook_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "snapshot",
+          "name": "SNAPSHOT",
+          "coverImage": "version_snapshot.webp",
+          "cards": [
+            "whyk_snapshot_personal_haum.webp",
+            "whyk_snapshot_personal_jiyu.webp",
+            "whyk_snapshot_personal_kya.webp",
+            "whyk_snapshot_personal_leesol.webp",
+            "whyk_snapshot_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "souvenir",
+          "name": "SOUVENIR",
+          "coverImage": "version_souvenir.webp",
+          "cards": [
+            "whyk_souvenir_personal_haum.webp",
+            "whyk_souvenir_personal_jiyu.webp",
+            "whyk_souvenir_personal_kya.webp",
+            "whyk_souvenir_personal_leesol.webp",
+            "whyk_souvenir_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "summerissue",
+          "name": "SUMMER ISSUE",
+          "coverImage": "version_summerissue.webp",
+          "cards": [
+            "whyk_summerissue_personal_haum.webp",
+            "whyk_summerissue_personal_jiyu.webp",
+            "whyk_summerissue_personal_kya.webp",
+            "whyk_summerissue_personal_leesol.webp",
+            "whyk_summerissue_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "bluehour",
+          "name": "PLANET BLUEHOUR",
+          "coverImage": "version_planetbluehour.avif",
+          "cards": [
+            "whyk_bluehour_personal_haum.webp",
+            "whyk_bluehour_personal_jiyu.webp",
+            "whyk_bluehour_personal_kya.webp",
+            "whyk_bluehour_personal_leesol.webp",
+            "whyk_bluehour_personal_sui.webp"
+          ]
+        },
+        {
+          "id": "sunset",
+          "name": "PLANET SUNSET",
+          "coverImage": "version_planetsunset.avif",
+          "cards": [
+            "whyk_sunset_personal_haum.webp",
+            "whyk_sunset_personal_jiyu.webp",
+            "whyk_sunset_personal_kya.webp",
+            "whyk_sunset_personal_leesol.webp",
+            "whyk_sunset_personal_sui.webp"
+          ]
+        }
+      ]
+    }
+  ]
 }
