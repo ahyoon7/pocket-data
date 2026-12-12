@@ -73,7 +73,8 @@
             "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/uncut_unit_05.webp"
           ]
         }
-      ]
+      ],
+      "artistId": "kiiikiii"
     },
     {
       "id": "delulu-pack",
@@ -128,7 +129,8 @@
             "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/delulu_headphone_personal_jiyu.webp"
           ]
         }
-      ]
+      ],
+      "artistId": "kiiikiii"
     },
     {
       "id": "whykikiii",
@@ -217,6 +219,45 @@
             "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/whyk_summerissue_personal_kya.webp",
             "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/whyk_summerissue_personal_sui.webp",
             "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/whyk_summerissue_personal_jiyu.webp"
+          ]
+        }
+      ],
+      "artistId": "kiiikiii"
+    },
+    {
+      "id": "the-chase",
+      "artistId": "hearts2hearts",
+      "name": "THE CHASE",
+      "coverImage": "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/album_the_chase.webp",
+      "versions": [
+        {
+          "id": "package",
+          "name": "PACKAGE VER",
+          "coverImage": "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/version_package.webp",
+          "cards": [
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_ana.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_carmen.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_ian.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_jiwoo.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_juun.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_stella.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_yeon.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_pakage_personal_yuha.webp"
+          ]
+        },
+        {
+          "id": "photobook",
+          "name": "PHOTOBOOK VER",
+          "coverImage": "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/version_photobook.webp",
+          "cards": [
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_ana.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_carmen.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_ian.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_jiwoo.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_juun.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_stella.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_yeon.webp",
+            "https://raw.githubusercontent.com/ahyoon7/pocket-data/main/images/thechase_photobook_personal_yuha.webp"
           ]
         }
       ]
